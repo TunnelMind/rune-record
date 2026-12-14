@@ -1,5 +1,8 @@
 # rune-record
 
+> **Moved to [TunnelMind/tm-oss](https://github.com/TunnelMind/tm-oss) at [`crates/rune-record/`](https://github.com/TunnelMind/tm-oss/tree/main/crates/rune-record).** This repo is kept read-only for history.
+> Still used from here until cutover: git dependencies pinned to a commit of this repo (they keep working).
+
 Reference Rust implementation of TunnelMind's signed records: ADR-001 attestation receipts, Receipt v1 envelopes and
 ADR-002 Rune node manifests. It is the one canonicaliser (RFC 8785 JCS) and Ed25519 signer that TunnelMind's Rust tools
 share, so a receipt made by any of them verifies the same way everywhere.
